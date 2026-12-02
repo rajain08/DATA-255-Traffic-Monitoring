@@ -73,7 +73,7 @@ outputs/       Generated predictions, reports, and figures
 scripts/       Fusion, reporting, and analysis utilities
 ```
 
-# Team Members
+## Team Members
 - Andrew Chau
 - Rish Jain
 - Raniel Quesada
